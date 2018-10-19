@@ -35,7 +35,13 @@ It should be 1)Decoupled and 2)uses Call node. The call node accepts a list of e
 There are two IO ports for sending and receiving memory requests to the cache. And there is an output IO port which uses the Call node and each elements inside the list represents an output.
 This interface is standardize across the nodes, and any accelerator should use the same interface.
 
-Now we look at the elements inside a test file. There are four main classes which each test file needs to have them.
+
+## Top Module
+The overall architecture of a top module looks like:
+
+![Top Module](./figure/TopModule.svg)
+
+There are four main classes which each test file needs to have them.
 
 1. Top module IO which has the overall structure of top module
 2. Top module definition which has the overall design of accelerator with _cache_ and _DRAM_.
@@ -54,3 +60,5 @@ class cilk_for_test01MainIO(implicit val p: Parameters) extends Module with Core
   })
 }
 ```
+
+There are _in_ and _out_ which they are inputs and outputs to TopModule. There are two debug ports _req_ and _resp_ for prboing DRAM.
