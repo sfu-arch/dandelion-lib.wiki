@@ -1,4 +1,4 @@
-<img align="right" src="/uploads/b4ba437f678b563bae5a0fca80c6fc03/dandy_lion_by_mutated_sushi-d9fa4b7.png"  width="256">
+![](https://csil-git1.cs.surrey.sfu.ca/Dandelion/dandelion-lib/uploads/b4ba437f678b563bae5a0fca80c6fc03/dandy_lion_by_mutated_sushi-d9fa4b7.png)
 
 __Simulation Tools__
 
