@@ -8,10 +8,9 @@ List
 -----
 1.  [Hello project](hello-example)
 2.  [Build Verilog/FIRTL](build-verilog-firtl)
-3.  [Chisel Useful Library](Useful-Chisel-Library)
-4.  [DecoupledIO](Data-Link)
-5.  [Comutation Nodes](compute-node)
-6.  [SoC FPGA Interface](SoC-Interface)
+3.  [DecoupledIO](Data-Link)
+4.  [Comutation Nodes](compute-node)
+5.  [SoC FPGA Interface](SoC-Interface)
 
 
 
