@@ -1,5 +1,6 @@
 **Test Fitting a Design on an FPGA**
 
+The following page describes dandelion's synthesis scripts.
 Several scripts have been created to simplify synthesizing a dandelion generated Chisel design for an Intel FPGA Cyclone V or Arria 10 chip. The scripts largely automate the following tasks:
 
 1. Creating a Quartus project directory for the correct device family
@@ -17,9 +18,10 @@ The [scripts](https://csil-git1.cs.surrey.sfu.ca/Dandelion/dandelion-lib/tree/ma
 ```
 module load altera
 ```
+
 **Design Requirements**
 
-The scripts look for a scala class that describes a 'top' module to instantiate the dandylion generated function.  At the time of writing, the generator tools don't create this top level class automatically.  Typically this class would instantiate one or more generated functions and connect them to any memories and memory arbiters required.  The class may look very similar to ones created for test bench files.  The code below illustrates the cilk_saxpyTopIO and cilk_saxpyTop classes created for the saxpy benchmarks (shortened for brevity). The class should have the same name as the main design (e.g. cilk_saxpy becomes cilk_saxpyTop).
+The scripts look for a scala class that describes a 'top' module to instantiate the dandelion generated function.  At the time of writing, _the generator tools don't create this top level class automatically_.  Typically this class would instantiate one or more generated functions and connect them to any memories and memory arbiters required.  The class may look very similar to ones created for test bench files.  The code below illustrates the cilk_saxpyTopIO and cilk_saxpyTop classes created for the saxpy benchmarks (shortened for brevity). The class should have the same name as the main design (e.g. cilk_saxpy becomes cilk_saxpyTop).
 
 ```scala
 class cilk_saxpyTopIO(implicit val p: Parameters)  extends Module with CoreParams with CacheParams {
